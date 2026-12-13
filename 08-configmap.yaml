@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: course-info
+data:
+  course: kubernetes
+  trainer: sivakumar
+  duration: 15hrs
+  is_live: "yes"

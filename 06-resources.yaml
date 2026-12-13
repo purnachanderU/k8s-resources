@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: resource-demo
+  labels:
+    project: roboshop
+    component: frontend
+    tier: frontend
+    team: roboshop-frontend
+  annotations:
+    jenkins_url: "https://jenkins.joindevops.com/job/roboshop/frontend"
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.26
+    resources:
+      requests:
+        cpu: "50m"
+        memory: "64Mi"
+      limits:
+        cpu: "50m"
+        memory: "64Mi"
