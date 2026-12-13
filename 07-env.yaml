@@ -12,6 +12,6 @@ spec:
     - name: course
       value: kubernetes
     - name: trainer
-      value: sivakumar
+      value: purnachander
     - name: duration
       value: 15hrs
