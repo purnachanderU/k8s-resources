@@ -4,6 +4,6 @@ metadata:
   name: course-info
 data:
   course: kubernetes
-  trainer: sivakumar
+  trainer: purnachander
   duration: 15hrs
   is_live: "yes"
