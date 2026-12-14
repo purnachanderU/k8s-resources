@@ -96,7 +96,7 @@ here line no:91 we are saying use 100MB
 main container logs i.e /var/log/nginx and name:nginx-logs
 this nginx-logs we are writing at almalinux and doing mount at line: 89
 when we do
-kubectl exec -it -name almalinux -- bash
+kubectl exec -it nginx(padname) -c almalinux -- bash
 # cd /mnt/nginx-logs ls access.logs nginx logs
 
 static provisioning
